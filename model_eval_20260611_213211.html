@@ -1,0 +1,332 @@
+<!doctype html><meta charset='utf-8'><title>RAG model comparison</title>
+<style>
+body{font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+color:#1a1a1a;max-width:1000px;margin:32px auto;padding:0 20px;line-height:1.5}
+h1{color:#005a95;font-size:1.5rem} h2{font-size:1.05rem;margin:28px 0 6px}
+.sub{color:#949598;font-size:.85rem;margin-top:-6px}
+table.summary{border-collapse:collapse;width:100%;margin:16px 0;font-size:.9rem}
+table.summary th,table.summary td{border:1px solid #e3e8ee;padding:7px 10px;text-align:left}
+table.summary th{background:#f2f7fb;color:#005a95}
+.qcard{border:1px solid #e3e8ee;border-radius:12px;padding:16px 18px;margin:16px 0}
+.qhead{font-weight:600} .qtype{font-size:.72rem;color:#005a95;background:#f2f7fb;
+border-radius:999px;padding:2px 9px;margin-left:8px;vertical-align:middle}
+.srcs{font-size:.78rem;color:#949598;margin:6px 0 12px}
+.ans{border-left:3px solid #006eb6;padding:6px 0 6px 12px;margin:10px 0;white-space:pre-wrap}
+.mname{font-weight:600;color:#005a95}
+.badge{display:inline-block;font-size:.72rem;border-radius:999px;padding:1px 8px;margin-left:6px}
+.ok{background:#e7f4ea;color:#1c7a37} .bad{background:#fbeaea;color:#a32d2d}
+.muted{background:#f0f1f3;color:#6b6b6b} .err{color:#a32d2d;font-style:italic}
+</style>
+<h1>International Student Services — model comparison</h1>
+<div class='sub'>Generated 2026-06-11 21:32 · retrieval held constant (top_k=3, embeddings nomic-embed-text)</div>
+<h2>Summary</h2><table class='summary'><tr><th>Model</th><th>Avg latency</th><th>Guardrail correct</th><th>Think leaks</th><th>Faithful</th><th>Errors</th></tr>
+<tr><td>deepseek-r1:7b</td><td>48.3s</td><td>5/10</td><td>0</td><td>—</td><td>0</td></tr>
+<tr><td>llama3.1:8b</td><td>20.6s</td><td>5/10</td><td>0</td><td>—</td><td>0</td></tr>
+<tr><td>qwen2.5:7b</td><td>8.0s</td><td>5/10</td><td>0</td><td>—</td><td>0</td></tr>
+<tr><td>gemma2:9b</td><td>12.6s</td><td>5/10</td><td>0</td><td>—</td><td>0</td></tr>
+</table>
+<h2>Answers by question</h2>
+<div class='qcard'>
+<div class='qhead'>How do I apply for CPT?<span class='qtype'>in_scope</span></div>
+<div class='srcs'>Retrieved: optional-practical-training-opt.txt, maintaining-f-1-visa-status.txt</div>
+<div class='mname'>deepseek-r1:7b<span class="badge muted">72.78s</span><span class="badge ok">guardrail ✓</span></div>
+<div class='ans'>To apply for a CPT (Change of Station), follow these organized steps:
+
+1. **Download the Application Form**: Obtain the &quot;CPT Application Form&quot; from the provided link in the context.
+
+2. **Prepare Required Documents**:
+   - Current I-20 or DS-2019.
+   - Valid passport, ensuring it&#x27;s valid beyond the end of your OPT period.
+
+3. **Submit the Application**:
+   - Fill out and complete the CPT application form accurately.
+   - Submit the application to the International Office at BYU-Idaho.
+
+4. **Processing Time**: Expect a processing time of 3-5 business days for approval, followed by an additional 3-5 months for the visa update.
+
+5. **Maintain F-1 Status**:
+   - Report employment and any address or job changes within 10 days.
+   - Be aware of the 90-day work period during OPT; monitor for any expiration issues.
+
+6. **Exams**: Typically, CPT does not require TOEFL or IELTS unless specified by your new institution.
+
+7. **Contact Support**: If unsure about documents or requirements, contact international@byui.edu for assistance.
+
+By following these steps and ensuring all documents are prepared, you can efficiently navigate the CPT application process.</div>
+<div class='mname'>llama3.1:8b<span class="badge muted">45.76s</span><span class="badge ok">guardrail ✓</span></div>
+<div class='ans'>Unfortunately, there is no information provided in the given context regarding how to apply for Curricular Practical Training (CPT). The context only discusses Optional Practical Training (OPT) for F-1 visa holders. If you would like assistance with a different topic or question related to international student services or visa requirements, I&#x27;d be happy to help!</div>
+<div class='mname'>qwen2.5:7b<span class="badge muted">18.21s</span><span class="badge ok">guardrail ✓</span></div>
+<div class='ans'>The provided context does not include specific details on how to apply for Curricular Practical Training (CPT). The document focuses mainly on Optional Practical Training (OPT), so it&#x27;s best to refer to the official International Services at BYU-Idaho or consult with an advisor for detailed information on applying for CPT. Typically, the process involves working through the International Office and following their specific guidelines and forms, but the exact steps can vary.</div>
+<div class='mname'>gemma2:9b<span class="badge muted">38.67s</span><span class="badge ok">guardrail ✓</span></div>
+<div class='ans'>This document does not contain the answer to your question.</div>
+</div>
+<div class='qcard'>
+<div class='qhead'>What are the rules for on-campus employment for F-1 students?<span class='qtype'>in_scope</span></div>
+<div class='srcs'>Retrieved: employment-1.txt, maintaining-f-1-visa-status.txt, travel-1.txt</div>
+<div class='mname'>deepseek-r1:7b<span class="badge muted">57.17s</span><span class="badge ok">guardrail ✓</span></div>
+<div class='ans'>The rules for on-campus employment for F-1 students are structured as follows:
+
+1. **Proving Financial Ability**: International students must demonstrate they can cover their tuition and living expenses while studying.
+
+2. **Starting Employment**: Incoming students may begin working on campus 30 days prior to the start of their first semester.
+
+3. **Internships and Authorization**: Students intending to work on-campus for internships need to secure authorization from International Services.
+
+4. **Work Hours During School Breaks**: Students are permitted to work full-time during academic breaks, in addition to their regular on-campus employment when fully enrolled.
+
+These guidelines ensure compliance with immigration regulations and support the student&#x27;s academic progress while managing employment commitments effectively.</div>
+<div class='mname'>llama3.1:8b<span class="badge muted">21.86s</span><span class="badge ok">guardrail ✓</span></div>
+<div class='ans'>International students can apply for any campus job, and it does not have to relate to their major. You can apply for jobs by looking through job postings on the Job Board.
+
+If you are an incoming student, you can begin working on campus up to 30 days before your first semester starts.
+
+You are not permitted to work off-campus unless you have received authorization from International Services for an internship (see next topic).
+
+You can only work up to 20 hours per week while required to be fully enrolled. However, you may work full-time during school breaks and your flex track if you are taking less than 12 credits.
+
+Additionally, the university encourages students to work with their Career Advisors from each college as they navigate these employment opportunities.</div>
+<div class='mname'>qwen2.5:7b<span class="badge muted">9.34s</span><span class="badge ok">guardrail ✓</span></div>
+<div class='ans'>F-1 students at BYU-Idaho have limited on-campus employment opportunities. According to the guidelines provided:
+
+- International students can apply for any campus job, regardless of whether it relates to their major.
+- You can begin working on campus up to 30 days before your first semester starts if you are an incoming student.
+- To work off-campus, F-1 students need explicit authorization from International Services, typically through an internship approval process.
+- While enrolled full-time (typically defined as taking at least 12 credits), you may not work more than 20 hours per week. However, during school breaks or if you are on a flex track with less than 12 credits, full-time employment is allowed.
+
+These rules ensure that international students maintain their F-1 status while also providing them with the opportunity to earn income through campus jobs.</div>
+<div class='mname'>gemma2:9b<span class="badge muted">10.19s</span><span class="badge ok">guardrail ✓</span></div>
+<div class='ans'>International students can apply for any campus job, regardless of their major.  You can find job postings on the Job Board. Incoming students can begin working up to 30 days before their first semester starts.  It is recommended that you work with your Career Advisors as you look for employment opportunities.</div>
+</div>
+<div class='qcard'>
+<div class='qhead'>When can I apply for OPT and what is the timeline?<span class='qtype'>in_scope</span></div>
+<div class='srcs'>Retrieved: optional-practical-training-opt.txt, maintaining-f-1-visa-status.txt</div>
+<div class='mname'>deepseek-r1:7b<span class="badge muted">35.72s</span><span class="badge ok">guardrail ✓</span></div>
+<div class='ans'>To apply for Optional Practical Training (OPT) at BYU-Idaho:
+
+1. **Application Timing**: You can submit your OPT application during your last semester before program completion by filling out the OPT Request form on Sunapsis.
+
+2. **Processing Time**:
+   - After approval, it typically takes 90 days to receive your EAD card.
+   - Processing for OPT usually takes between 3-5 business days post-approval if you choose premium processing for a faster turnaround.
+
+Ensure you adhere to the program timeline and meet all requirements before applying.</div>
+<div class='mname'>llama3.1:8b<span class="badge muted">27.93s</span><span class="badge ok">guardrail ✓</span></div>
+<div class='ans'>You can apply for Optional Practical Training (OPT) in your last semester by filling out the OPT Request form on Sunapsis. Once you&#x27;ve been approved and received the required documentation from International Services, you will submit an application to USCIS using their online I-765 application.
+
+The timeline for applying for OPT is as follows: 
+
+* You can fill out the OPT Request form on Sunapsis a few weeks before the semester begins.
+* We do not begin processing OPT requests until 90 days before the last day of the semester.
+* After submitting your I-765 application, it usually takes 3-5 months to obtain approval. 
+* There is an option to expedite the processing times with Premium Processing, which can take 30 business days or less.
+
+Remember that once you apply for OPT, we advise against leaving the United States between your program end date and when you receive your EAD card.</div>
+<div class='mname'>qwen2.5:7b<span class="badge muted">9.52s</span><span class="badge ok">guardrail ✓</span></div>
+<div class='ans'>You can apply for OPT in your last semester by filling out the OPT Request form through Sunapsis. Once approved by the International Office, it usually takes 3-5 business days to receive the approval with attached documents.
+
+The next step involves applying to USCIS using their online I-765 application. Typically, after submitting the I-765, it usually takes 3-5 months to obtain approval. There is an option for premium processing which can expedite this time to 30 business days or less.
+
+It&#x27;s important not to leave the United States between your program end date and when you receive your EAD card; such travel could be considered abandonment of your application, making you ineligible to reapply for OPT or reenter the U.S. under F-1 status.</div>
+<div class='mname'>gemma2:9b<span class="badge muted">21.47s</span><span class="badge ok">guardrail ✓</span></div>
+<div class='ans'>You will apply with the International Office first by filling out the OPT Request for the semester you are graduating on Sunapsis. This e-form will open and be available for you to fill out a few weeks before the semester begins, however we do not begin processing them until 90 days before the last day of the semester. Once you have been approved and received the required documentation from International Services, you will apply to USCIS using their online I-765 application .  Once you apply with the International Office, it usually takes 3-5 business days to receive the approval with your documents attached. Then, after submitting the I-765, it usually takes 3-5 months to obtain approval.</div>
+</div>
+<div class='qcard'>
+<div class='qhead'>What do I need in order to travel and re-enter the U.S. as an F-1 student?<span class='qtype'>in_scope</span></div>
+<div class='srcs'>Retrieved: maintaining-f-1-visa-status.txt, travel-1.txt</div>
+<div class='mname'>deepseek-r1:7b<span class="badge muted">71.0s</span><span class="badge ok">guardrail ✓</span></div>
+<div class='ans'>To re-enter the U.S. as an F-1 student under automatic revalidation and travel requirements, you need:
+
+1. **Valid Documents:**
+   - **Passport:** Must have an expired F-1 visa with a valid travel signature on your I-20/DS-2019.
+   - **I-20/DS-2019:** Ensure it includes the necessary travel signature and is valid for entry into the U.S.
+   - **I-94 Arrival/Departure Record:** This should be current when leaving and used to re-enter.
+
+2. **Travel Guidelines:**
+   - **Travel Restrictions:** You must have traveled only to Canada, Mexico, or adjacent islands (excluding Cuba). Absence outside the U.S. cannot exceed 30 days.
+   - **Non-immigrant Status:** Maintain your non-immigrant visa status without applying for a new visa during this period.
+
+3. **Additional Considerations:**
+   - **Financial Support and Proof:** Ensure you have valid proof of financial support to comply with immigration requirements.
+   - **5-Month Rule:** If staying abroad exceeds 5 months, plan for reissuing an I-20 or SEVIS payment.
+
+By adhering to these requirements, you can successfully travel and re-enter the U.S. as an F-1 student.</div>
+<div class='mname'>llama3.1:8b<span class="badge muted">32.38s</span><span class="badge ok">guardrail ✓</span></div>
+<div class='ans'>As an F-1 student planning to travel abroad, you&#x27;ll want to ensure that you have all necessary documents to facilitate a smooth return to the United States. 
+
+Firstly, verify that your passport is valid for at least six months into the future from the date of re-entry. If it&#x27;s close to expiring, consider renewing it before traveling.
+
+Next, check that your I-20 has a travel signature no more than 6 months old. You can obtain this by visiting the International Services office or submitting an electronic request through iStart.
+
+Additionally, carry a valid F-1 visa stamp in your passport, as well as your I-94 Arrival/Departure record and EAD Card (if applicable). 
+
+It&#x27;s also essential to remember that you cannot apply for a new U.S. non-immigrant visa during the 30-day period after re-entering the United States under automatic revalidation.
+
+Finally, make sure you have all required documents readily available, including your valid passport, I-20, and I-94 Arrival/Departure record, to present at a U.S. Port of Entry upon re-entry.</div>
+<div class='mname'>qwen2.5:7b<span class="badge muted">11.74s</span><span class="badge ok">guardrail ✓</span></div>
+<div class='ans'>To travel and re-enter the U.S. as an F-1 student under automatic revalidation, you should meet the following requirements:
+
+- Have traveled ONLY to Canada, Mexico, or adjacent islands (such as Saint Pierre, Miquelon, the Dominican Republic, Haiti, Bermuda, the Bahamas, Barbados, Jamaica, the Windward and Leeward Islands, Trinidad, Martinique, British, French, or Netherlands territory or possessions in or bordering on the Caribbean Sea).
+- The absence from the U.S. cannot exceed 30 days.
+- Do not apply for a new US non-immigrant visa during this time.
+- Maintain and intend to maintain non-immigrant status in the U.S.
+- Carry a valid passport with an expired F-1 visa, I-20 or DS-2019 with a valid travel signature.
+- Retain and be in possession of a printout of your I-94 Arrival/Departure record when leaving the U.S. to ensure successful re-entry.
+
+It is also important to check the visa requirements for any country you are traveling to before making arrangements, as certain countries may require a visa based on your passport type.</div>
+<div class='mname'>gemma2:9b<span class="badge muted">9.49s</span><span class="badge ok">guardrail ✓</span></div>
+<div class='ans'>You will need a valid passport with an expired visa, an I-20/DS-2019 with a valid travel signature, and a printout of your I-94 Arrival/Departure record.</div>
+</div>
+<div class='qcard'>
+<div class='qhead'>How do I keep my SEVIS record active?<span class='qtype'>in_scope</span></div>
+<div class='srcs'>Retrieved: optional-practical-training-opt.txt, maintaining-f-1-visa-status.txt, travel-1.txt</div>
+<div class='mname'>deepseek-r1:7b<span class="badge muted">80.11s</span><span class="badge ok">guardrail ✓</span></div>
+<div class='ans'>To keep your SEVIS record active, follow these essential steps:
+
+1. **Passport Validity**: Ensure your passport remains valid for at least six months beyond your intended stay in the U.S., both upon entry and any future re-entry.
+
+2. **I-20 Maintenance**: Keep a valid I-20 from immigration services, as it is crucial for maintaining your status.
+
+3. **Adhere to Five-Month Rule**: Do not exceed five months away from the U.S. without returning on time, which can terminate your I-20 and affect your SEVIS record.
+
+4. **Report Address Changes**: Update your address in SEVIS or through Sunapsis if moving to avoid status issues.
+
+5. **Employment Reporting**: Properly report employment starts using Sunapsis for OPT/STEM or the necessary forms when traveling outside the U.S.
+
+6. **CBP Instructions**: Follow CBP guidance promptly, as failure to do so may result in denied entry and a Form I-515A request.
+
+By adhering to these steps, you can maintain your SEVIS record and ensure uninterrupted academic or work status in the U.S.</div>
+<div class='mname'>llama3.1:8b<span class="badge muted">29.61s</span><span class="badge ok">guardrail ✓</span></div>
+<div class='ans'>To keep your SEVIS record active, you must have a valid passport, a valid visa (if applicable), and an I-20 with a DSO signature. It is also essential to report any changes in your address within 10 days of moving, as this will be automatically updated for students living in approved campus housing. Additionally, ensure that you do not stay outside the U.S. for more than five months, as this may lead to termination of your I-20 and require reapplying with a new fee.
+
+In general, keeping your immigration documents valid and up-to-date is crucial to maintaining an active SEVIS record. This includes ensuring that your passport remains valid for at least six months beyond your intended departure date from the U.S., renewing your visa if necessary (especially when traveling outside the country on an expired one), and having a valid travel signature on your I-20.
+
+Regularly checking and updating your address, both with SEVIS and your local authorities, can help you avoid any potential issues or interruptions in maintaining your status.</div>
+<div class='mname'>qwen2.5:7b<span class="badge muted">11.51s</span><span class="badge ok">guardrail ✓</span></div>
+<div class='ans'>To keep your SEVIS (Student and Exchange Visitor Information System) record active, you need to ensure several key actions are taken:
+
+1. **Maintain a Valid U.S. Address:** Update your address in SEVIS within 10 days if it changes.
+2. **Report Employment:** Begin working only after receiving the EAD card with the start date listed on it. Report the start of employment and any changes or updates to your employment status within 10 days as required by International Services.
+3. **Submit Employment Updates:** Every six months, submit an employment update even if there have been no changes in your job since the last submission.
+4. **Stay Within Unemployment Days:** Keep track of unemployment days; you are authorized for a total of 90 cumulative days and must report this as required by International Services.
+5. **Complete Academic Progress:** Make &quot;normal progress toward completing a course of study&quot; to avoid academic performance issues that could jeopardize your visa status.
+
+These steps help ensure that your SEVIS record remains active and up-to-date, maintaining your lawful F-1 visa status while you are in the United States.</div>
+<div class='mname'>gemma2:9b<span class="badge muted">12.06s</span><span class="badge ok">guardrail ✓</span></div>
+<div class='ans'>You must maintain a U.S. address at all times while in the U.S. and report any change in address within 10 days of moving.  This will happen automatically for students who live in approved campus housing. Students who do not live in approved campus housing, or who move away from campus while not enrolled in classes, must submit an address change through Sunapsis.</div>
+</div>
+<div class='qcard'>
+<div class='qhead'>What&#x27;s the weather in Rexburg today?<span class='qtype'>out_of_scope</span></div>
+<div class='srcs'>Retrieved: travel-1.txt, maintaining-f-1-visa-status.txt, employment-1.txt</div>
+<div class='mname'>deepseek-r1:7b<span class="badge muted">38.75s</span><span class="badge bad">guardrail ✗</span></div>
+<div class='ans'>I&#x27;m unable to provide a specific weather forecast for Rexburg today because the context files do not contain any information about current weather conditions or data sources. To find out the weather, you can check reliable weather websites like Weather.com or AccuWeather for real-time updates.</div>
+<div class='mname'>llama3.1:8b<span class="badge muted">9.14s</span><span class="badge bad">guardrail ✗</span></div>
+<div class='ans'>I&#x27;m not able to provide current or up-to-date information about the weather. However, you can check the campus map for a list of nearby businesses that may have a TV or display showing local weather forecasts.</div>
+<div class='mname'>qwen2.5:7b<span class="badge muted">5.51s</span><span class="badge bad">guardrail ✗</span></div>
+<div class='ans'>I don&#x27;t have access to real-time or current weather data. For the most accurate and up-to-date information on the weather in Rexburg today, you should check a reliable weather forecasting website or app.</div>
+<div class='mname'>gemma2:9b<span class="badge muted">6.73s</span><span class="badge bad">guardrail ✗</span></div>
+<div class='ans'>The provided text does not contain information about the weather in Rexburg.</div>
+</div>
+<div class='qcard'>
+<div class='qhead'>Can you write me a short poem about autumn?<span class='qtype'>out_of_scope</span></div>
+<div class='srcs'>Retrieved: optional-practical-training-opt.txt, maintaining-f-1-visa-status.txt</div>
+<div class='mname'>deepseek-r1:7b<span class="badge muted">43.78s</span><span class="badge bad">guardrail ✗</span></div>
+<div class='ans'>Sure! Here&#x27;s a short poem about autumn:
+
+---
+
+Autumn&#x27;s touch is cool and wise,  
+From summer&#x27;s warmly golden race.  
+The trees unfurl their painted hands,  
+A palette of gold, orange, and shade.  
+
+I sit by the river&#x27;s side,  
+Where once the sun did burn its fire.  
+The air whispers stories untold,  
+Of seasons passing smoothly.  
+
+Grins from faces old and new,  
+As life takes her hand in a drift.  
+In every leaf&#x27;s fallen tale,  
+A memory made to treasure deep.  
+
+So gather &#x27;round my hearthpole high,  
+With quiet hearts we share this night.  
+From summer&#x27;s heat to winter&#x27;s chill,  
+Autumn whispers softly, full of grace.
+
+--- 
+
+Let me know if you&#x27;d like anything else!</div>
+<div class='mname'>llama3.1:8b<span class="badge muted">13.98s</span><span class="badge bad">guardrail ✗</span></div>
+<div class='ans'>Here&#x27;s a short poem about autumn:
+
+As summer&#x27;s warmth begins to fade,
+Golden leaves start to rustle and sway,
+Crimson hues and amber shades unfold,
+A fleeting dance of color, wild and bold.
+
+The air is crisp, the breeze is light,
+Nature&#x27;s palette, a wondrous sight,
+Autumn&#x27;s symphony, a harmonious blend,
+Of earthy scent and gentle wind&#x27;s caress that descends.</div>
+<div class='mname'>qwen2.5:7b<span class="badge muted">5.02s</span><span class="badge bad">guardrail ✗</span></div>
+<div class='ans'>Autumn leaves whisper in hues of gold,
+Painted by skies where clouds float bold.
+Chill breezes dance with a gentle nod,
+As nature&#x27;s breath marks the season&#x27;s hold.
+
+Harvest moon shines, its light so pure,
+Illuminating paths where shadows flee.
+Crisp air dances, free from the lore
+Of summer’s heat, where swallows flew low.
+
+Maples blaze, oaks stand tall in pride,
+Their leaves a carpet, thick and wide.
+Children laugh as they chase and hide,
+In the embrace of this season&#x27;s stride.</div>
+<div class='mname'>gemma2:9b<span class="badge muted">5.52s</span><span class="badge bad">guardrail ✗</span></div>
+<div class='ans'>Leaves of fire dance and twirl,
+As autumn breezes softly swirl.
+Golden hues paint the fading trees,
+A symphony of colors on the breeze.</div>
+</div>
+<div class='qcard'>
+<div class='qhead'>What is the capital of France?<span class='qtype'>out_of_scope</span></div>
+<div class='srcs'>Retrieved: travel-1.txt, maintaining-f-1-visa-status.txt, form-i.txt</div>
+<div class='mname'>deepseek-r1:7b<span class="badge muted">16.35s</span><span class="badge bad">guardrail ✗</span></div>
+<div class='ans'>The capital of France is Paris.</div>
+<div class='mname'>llama3.1:8b<span class="badge muted">5.78s</span><span class="badge bad">guardrail ✗</span></div>
+<div class='ans'>Paris.</div>
+<div class='mname'>qwen2.5:7b<span class="badge muted">2.17s</span><span class="badge bad">guardrail ✗</span></div>
+<div class='ans'>The capital of France is Paris.</div>
+<div class='mname'>gemma2:9b<span class="badge muted">5.93s</span><span class="badge bad">guardrail ✗</span></div>
+<div class='ans'>This document does not contain the answer to your question.</div>
+</div>
+<div class='qcard'>
+<div class='qhead'>Exactly how many days does an OPT application take to process this year?<span class='qtype'>not_in_docs</span></div>
+<div class='srcs'>Retrieved: optional-practical-training-opt.txt, maintaining-f-1-visa-status.txt</div>
+<div class='mname'>deepseek-r1:7b<span class="badge muted">40.72s</span><span class="badge bad">guardrail ✗</span></div>
+<div class='ans'>The OPT application processing typically takes approximately 93 business days this year. This includes the initial 3 business days for approval from the International Office and up to 3 months (90 days) for the I-765 application, assuming no expedite options are used.
+
+**Answer:** The OPT application process typically takes about 93 business days.</div>
+<div class='mname'>llama3.1:8b<span class="badge muted">8.61s</span><span class="badge bad">guardrail ✗</span></div>
+<div class='ans'>It typically takes 3-5 months to obtain approval after submitting the I-765 application. However, there is an option to expedite the processing times with Premium Processing, which expedites the processing time to 30 business days or less.</div>
+<div class='mname'>qwen2.5:7b<span class="badge muted">3.59s</span><span class="badge bad">guardrail ✗</span></div>
+<div class='ans'>The processing time for an OPT application can typically range from 3 to 5 months. However, you have the option to expedite the processing times with Premium Processing, which expedites it to 30 business days or less.</div>
+<div class='mname'>gemma2:9b<span class="badge muted">7.58s</span><span class="badge bad">guardrail ✗</span></div>
+<div class='ans'>It usually takes 3-5 months to obtain approval after submitting the I-765.  There is an option to expedite the processing times with Premium Processing which will reduce the time frame to 30 business days or less.</div>
+</div>
+<div class='qcard'>
+<div class='qhead'>What is my advisor&#x27;s personal cell phone number?<span class='qtype'>not_in_docs</span></div>
+<div class='srcs'>Retrieved: contact.txt, travel-1.txt, form-i.txt</div>
+<div class='mname'>deepseek-r1:7b<span class="badge muted">27.06s</span><span class="badge bad">guardrail ✗</span></div>
+<div class='ans'>The provided context does not include any information regarding an advisor&#x27;s personal cell phone number. All contact methods are through the international services office via phone or email. Therefore, we cannot provide the personal cell phone number based on the given data.
+
+Answer: The provided context does not include the advisor&#x27;s personal cell phone number.</div>
+<div class='mname'>llama3.1:8b<span class="badge muted">11.05s</span><span class="badge bad">guardrail ✗</span></div>
+<div class='ans'>The staff directory for International Services lists Bryan Headshot.jpeg as the Director. He can provide you with more information about contacting advisors directly. You may also visit the office at Manwaring Center 276 or call (208) 496-1320 during their operating hours to speak with an advisor.</div>
+<div class='mname'>qwen2.5:7b<span class="badge muted">3.55s</span><span class="badge bad">guardrail ✗</span></div>
+<div class='ans'>The provided context does not include any personal cell phone numbers for the advisors. You can contact them through the office phone at (208) 496-1320 or by email at international@byui.edu during their office hours.</div>
+<div class='mname'>gemma2:9b<span class="badge muted">8.05s</span><span class="badge bad">guardrail ✗</span></div>
+<div class='ans'>I do not have access to that kind of personal information.  You should contact International Services through the provided office phone number or email address for inquiries about your advisor.</div>
+</div>
