@@ -1,4 +1,4 @@
-# International Student Services AI Assistant 
+# International Student Services RAG Assistant 
 
 ![User Interface](assets/UI.png)
 
